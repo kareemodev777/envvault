@@ -1,0 +1,16 @@
+{
+  "name": "envvault",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local-first encrypted environment vault for developers and agents.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "test": "node --test tests/*.test.mjs"
+  }
+}
